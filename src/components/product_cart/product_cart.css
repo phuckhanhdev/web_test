@@ -1,0 +1,257 @@
+/* ============================================
+   PRODUCT CARD - COMPACT VERSION
+   ============================================ */
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  min-width: 0;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Image - Square ratio */
+.product-card-image {
+  position: relative;
+  width: 100%;
+  padding-top: 100%;
+  background-color: #f5f5f5;
+  overflow: hidden;
+}
+
+.product-card-image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Wishlist Button */
+.product-card-wishlist {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 2;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  padding: 0;
+}
+
+.product-card-wishlist svg {
+  width: 16px;
+  height: 16px;
+  color: #F47521;
+  stroke-width: 2;
+}
+
+.product-card-wishlist.active svg {
+  fill: #F47521;
+}
+
+/* Badges */
+.product-card-badges {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 2;
+}
+
+.product-card-badge {
+  padding: 3px 6px;
+  font-size: 9px;
+  font-weight: 600;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+
+.product-card-badge.freeship {
+  background-color: #22c55e;
+  color: #fff;
+}
+
+.product-card-badge.sale {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+.product-card-badge.new {
+  background-color: #F47521;
+  color: #fff;
+}
+
+/* Product Info - Compact padding */
+.product-card-info {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  flex: 1;
+}
+
+/* Shop Info */
+.product-card-shop {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 4px;
+}
+
+.product-card-shop-avatar {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #eee;
+  flex-shrink: 0;
+}
+
+.product-card-shop-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card-shop-name {
+  font-size: 11px;
+  color: #666;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Product Title - Smaller */
+.product-card-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #1a1a1a;
+  line-height: 1.3;
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Tags */
+.product-card-tags {
+  margin-bottom: 4px;
+}
+
+.product-card-tag {
+  font-size: 10px;
+  color: #F47521;
+  font-weight: 500;
+}
+
+/* Rating */
+.product-card-rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-bottom: 4px;
+}
+
+.product-card-rating svg {
+  width: 10px;
+  height: 10px;
+  color: #fbbf24;
+  fill: #fbbf24;
+}
+
+.product-card-rating span {
+  font-size: 10px;
+  font-weight: 500;
+  color: #666;
+}
+
+/* Price - Smaller */
+.product-card-price {
+  font-size: 14px;
+  font-weight: 700;
+  color: #F47521;
+  margin-top: auto;
+  margin-bottom: 8px;
+}
+
+.product-card-price-original {
+  font-size: 11px;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 4px;
+  font-weight: 400;
+}
+
+/* Add to Cart Button - Smaller */
+.product-card-button {
+  width: 100%;
+  padding: 8px 12px;
+  background-color: #1a1a1a;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.product-card-button:hover {
+  background-color: #F47521;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .product-card-info {
+    padding: 8px;
+  }
+  
+  .product-card-title {
+    font-size: 11px;
+  }
+  
+  .product-card-price {
+    font-size: 13px;
+  }
+  
+  .product-card-button {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+  
+  .product-card-wishlist {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .product-card-wishlist svg {
+    width: 12px;
+    height: 12px;
+  }
+  
+  .product-card-shop {
+    display: none;
+  }
+}

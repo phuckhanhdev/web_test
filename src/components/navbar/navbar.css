@@ -1,0 +1,83 @@
+.navbar_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: 60px;
+}
+.name_container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 3;
+}
+.link_container {
+  display: flex;
+  align-items: center;
+  width: 30vw;
+  justify-content: space-around;
+  flex: 8;
+}
+.hover-underline-animation {
+  display: inline-block;
+  position: relative;
+  color: #000;
+  font-weight: 200;
+  font-size: 1.5rem;
+}
+
+.hover-underline-animation::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #31572c;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+.hover-underline-animation:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+.active {
+  text-decoration: underline;
+}
+.btn_container {
+  flex: 3;
+  display: flex;
+  justify-content: space-around;
+}
+.btn_container button:first-child {
+  background-color: #000;
+  border-width: 1px;
+  border-color: #000;
+  width: 100px;
+  height: 40px;
+  color: #fff;
+}
+.btn_container button:last-child {
+  background-color: #fff;
+  border-width: 1px;
+  border-color: #000;
+  width: 100px;
+  height: 40px;
+}
+.btn_container button:hover {
+  cursor: pointer;
+}
+.btn_home_navbar {
+  background-color: transparent;
+  cursor: pointer;
+  border: none;
+}

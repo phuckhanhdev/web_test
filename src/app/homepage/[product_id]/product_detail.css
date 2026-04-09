@@ -1,0 +1,63 @@
+/* ============================================
+   PRODUCT DETAIL PAGE
+   ============================================ */
+
+.product-detail-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px 40px;
+}
+
+/* Main Grid - Image column constrained */
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(auto, 520px) 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* Image Column - Fixed width */
+.product-detail-images {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+  max-width: 520px;
+}
+
+/* Info Column */
+.product-detail-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .product-detail-grid {
+    grid-template-columns: minmax(auto, 450px) 1fr;
+    gap: 30px;
+  }
+  
+  .product-detail-images {
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-detail-page {
+    padding: 16px;
+  }
+  
+  .product-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .product-detail-images {
+    position: relative;
+    top: 0;
+    max-width: 100%;
+  }
+}

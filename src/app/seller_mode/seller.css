@@ -1,0 +1,709 @@
+/* ============================================
+   SELLER MODE - SHARED STYLES
+   Crunchyroll Orange Theme
+   ============================================ */
+
+:root {
+  --seller-primary: #F47521;
+  --seller-primary-dark: #e5651a;
+  --seller-primary-light: rgba(244, 117, 33, 0.1);
+  --seller-bg: #f5f5f5;
+  --seller-card: #ffffff;
+  --seller-text: #1a1a1a;
+  --seller-text-secondary: #666666;
+  --seller-text-muted: #999999;
+  --seller-border: #e5e5e5;
+  --seller-success: #22c55e;
+  --seller-warning: #f59e0b;
+  --seller-error: #ef4444;
+  --seller-info: #3b82f6;
+  --seller-sidebar-width: 260px;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+.seller-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--seller-bg);
+}
+
+.seller-main {
+  flex: 1;
+  margin-left: var(--seller-sidebar-width);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.seller-content {
+  flex: 1;
+  padding: 24px;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* ============================================
+   PAGE HEADER
+   ============================================ */
+.seller-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.seller-page-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--seller-text);
+  margin: 0;
+}
+
+.seller-page-subtitle {
+  font-size: 14px;
+  color: var(--seller-text-secondary);
+  margin: 4px 0 0 0;
+}
+
+/* ============================================
+   CARDS
+   ============================================ */
+.seller-card {
+  background-color: var(--seller-card);
+  border: 1px solid var(--seller-border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.seller-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--seller-border);
+}
+
+.seller-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--seller-text);
+  margin: 0;
+}
+
+/* Stat Cards */
+.seller-stat-card {
+  background-color: var(--seller-card);
+  border: 1px solid var(--seller-border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.seller-stat-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--seller-primary-light);
+  color: var(--seller-primary);
+  margin-bottom: 8px;
+}
+
+.seller-stat-card-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.seller-stat-card-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--seller-text);
+  line-height: 1;
+}
+
+.seller-stat-card-label {
+  font-size: 14px;
+  color: var(--seller-text-secondary);
+}
+
+.seller-stat-card-trend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.seller-stat-card-trend.up {
+  color: var(--seller-success);
+}
+
+.seller-stat-card-trend.down {
+  color: var(--seller-error);
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+.seller-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: none;
+  text-decoration: none;
+}
+
+.seller-btn-primary {
+  background-color: var(--seller-primary);
+  color: #fff;
+}
+
+.seller-btn-primary:hover {
+  background-color: var(--seller-primary-dark);
+}
+
+.seller-btn-secondary {
+  background-color: var(--seller-card);
+  color: var(--seller-text);
+  border: 1px solid var(--seller-border);
+}
+
+.seller-btn-secondary:hover {
+  border-color: var(--seller-primary);
+  color: var(--seller-primary);
+}
+
+.seller-btn-ghost {
+  background: none;
+  color: var(--seller-text-secondary);
+  padding: 8px 12px;
+}
+
+.seller-btn-ghost:hover {
+  background-color: var(--seller-primary-light);
+  color: var(--seller-primary);
+}
+
+.seller-btn-sm {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.seller-btn-icon {
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.seller-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ============================================
+   TABLES
+   ============================================ */
+.seller-table-container {
+  overflow-x: auto;
+}
+
+.seller-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.seller-table th {
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--seller-text-secondary);
+  background-color: #fafafa;
+  border-bottom: 1px solid var(--seller-border);
+}
+
+.seller-table td {
+  padding: 16px;
+  font-size: 14px;
+  color: var(--seller-text);
+  border-bottom: 1px solid var(--seller-border);
+  vertical-align: middle;
+}
+
+.seller-table tr:hover td {
+  background-color: #fafafa;
+}
+
+.seller-table tr:last-child td {
+  border-bottom: none;
+}
+
+.seller-table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* ============================================
+   STATUS BADGES
+   ============================================ */
+.seller-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.seller-badge-pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.seller-badge-processing {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.seller-badge-shipping {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+.seller-badge-complete {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.seller-badge-cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* ============================================
+   TABS
+   ============================================ */
+.seller-tabs {
+  display: flex;
+  gap: 4px;
+  background-color: var(--seller-card);
+  border: 1px solid var(--seller-border);
+  border-radius: 10px;
+  padding: 4px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+}
+
+.seller-tab {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--seller-text-secondary);
+  background: none;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.seller-tab:hover {
+  background-color: #f5f5f5;
+  color: var(--seller-text);
+}
+
+.seller-tab.active {
+  background-color: var(--seller-primary);
+  color: #fff;
+}
+
+/* ============================================
+   FORMS
+   ============================================ */
+.seller-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.seller-form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--seller-text);
+}
+
+.seller-form-input,
+.seller-form-select,
+.seller-form-textarea {
+  padding: 12px 16px;
+  font-size: 14px;
+  border: 1px solid var(--seller-border);
+  border-radius: 8px;
+  background-color: var(--seller-card);
+  transition: border-color 0.15s ease;
+  width: 100%;
+}
+
+.seller-form-input:focus,
+.seller-form-select:focus,
+.seller-form-textarea:focus {
+  outline: none;
+  border-color: var(--seller-primary);
+}
+
+.seller-form-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.seller-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* ============================================
+   MODAL
+   ============================================ */
+.seller-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.seller-modal {
+  background-color: var(--seller-card);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.seller-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--seller-border);
+}
+
+.seller-modal-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--seller-text);
+  margin: 0;
+}
+
+.seller-modal-close {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: var(--seller-text-secondary);
+}
+
+.seller-modal-close:hover {
+  color: var(--seller-text);
+}
+
+.seller-modal-body {
+  padding: 24px;
+}
+
+.seller-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--seller-border);
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.seller-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.seller-empty svg {
+  width: 64px;
+  height: 64px;
+  color: var(--seller-text-muted);
+  margin-bottom: 16px;
+}
+
+.seller-empty-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--seller-text);
+  margin: 0 0 8px 0;
+}
+
+.seller-empty-text {
+  font-size: 14px;
+  color: var(--seller-text-secondary);
+  margin: 0 0 20px 0;
+}
+
+/* ============================================
+   LOADING
+   ============================================ */
+.seller-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 16px;
+}
+
+.seller-loading-text {
+  font-size: 14px;
+  color: var(--seller-text-secondary);
+}
+
+/* ============================================
+   GRID LAYOUTS
+   ============================================ */
+.seller-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.seller-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.seller-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.seller-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ============================================
+   PRODUCT CARDS
+   ============================================ */
+.seller-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.seller-product-card {
+  background-color: var(--seller-card);
+  border: 1px solid var(--seller-border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.15s ease;
+}
+
+.seller-product-card:hover {
+  border-color: var(--seller-primary);
+  box-shadow: 0 4px 12px rgba(244, 117, 33, 0.1);
+}
+
+.seller-product-card-image {
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #f5f5f5;
+  position: relative;
+  overflow: hidden;
+}
+
+.seller-product-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.seller-product-card-body {
+  padding: 16px;
+}
+
+.seller-product-card-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--seller-text);
+  margin: 0 0 8px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.seller-product-card-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--seller-primary);
+  margin: 0 0 8px 0;
+}
+
+.seller-product-card-stock {
+  font-size: 13px;
+  color: var(--seller-text-secondary);
+}
+
+.seller-product-card-actions {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--seller-border);
+}
+
+/* ============================================
+   SEARCH BAR
+   ============================================ */
+.seller-search-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.seller-search-input {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: var(--seller-card);
+  border: 1px solid var(--seller-border);
+  border-radius: 8px;
+}
+
+.seller-search-input svg {
+  width: 20px;
+  height: 20px;
+  color: var(--seller-text-muted);
+  flex-shrink: 0;
+}
+
+.seller-search-input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+}
+
+/* ============================================
+   AVATAR
+   ============================================ */
+.seller-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #f5f5f5;
+  flex-shrink: 0;
+}
+
+.seller-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.seller-avatar-lg {
+  width: 80px;
+  height: 80px;
+}
+
+.seller-avatar-sm {
+  width: 32px;
+  height: 32px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1200px) {
+  .seller-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .seller-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --seller-sidebar-width: 0px;
+  }
+  
+  .seller-main {
+    margin-left: 0;
+  }
+  
+  .seller-content {
+    padding: 16px;
+  }
+  
+  .seller-stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .seller-form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .seller-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  
+  .seller-tabs {
+    width: 100%;
+  }
+  
+  .seller-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .seller-product-grid {
+    grid-template-columns: 1fr;
+  }
+}

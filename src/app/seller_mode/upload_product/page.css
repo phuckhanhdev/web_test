@@ -1,0 +1,179 @@
+/* ============================================
+   UPLOAD PRODUCT PAGE
+   ============================================ */
+.upload-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.upload-section {
+  margin-bottom: 0;
+}
+
+/* Images Grid */
+.upload-images-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 16px;
+}
+
+.upload-image-item {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #f5f5f5;
+}
+
+.upload-image-remove {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.upload-image-item:hover .upload-image-remove {
+  opacity: 1;
+}
+
+.upload-image-remove svg {
+  width: 14px;
+  height: 14px;
+  color: #fff;
+}
+
+.upload-image-add {
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px dashed #e5e5e5;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  color: #666;
+}
+
+.upload-image-add:hover {
+  border-color: #F47521;
+  color: #F47521;
+  background-color: rgba(244, 117, 33, 0.05);
+}
+
+.upload-image-add svg {
+  width: 24px;
+  height: 24px;
+}
+
+.upload-image-add span {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Options List */
+.upload-options-list,
+.upload-descriptions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.upload-option-item,
+.upload-description-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px;
+  background-color: #fafafa;
+  border-radius: 10px;
+}
+
+.upload-option-fields,
+.upload-description-fields {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.upload-description-fields {
+  grid-template-columns: 1fr 2fr;
+}
+
+.upload-option-remove {
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ef4444;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+  margin-top: 28px;
+}
+
+.upload-option-remove:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-color: #ef4444;
+}
+
+.upload-option-remove svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Actions */
+.upload-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .upload-option-fields {
+    grid-template-columns: 1fr;
+  }
+  
+  .upload-description-fields {
+    grid-template-columns: 1fr;
+  }
+  
+  .upload-option-remove {
+    margin-top: 0;
+    align-self: flex-end;
+  }
+  
+  .upload-actions {
+    flex-direction: column-reverse;
+  }
+  
+  .upload-actions .seller-btn {
+    width: 100%;
+  }
+}

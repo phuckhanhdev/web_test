@@ -1,0 +1,104 @@
+/* ============================================
+   ORDERS PAGE
+   ============================================ */
+.orders-page {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tab Count Badge */
+.orders-tab-count {
+  margin-left: 6px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  background-color: rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+}
+
+.seller-tab.active .orders-tab-count {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Order ID */
+.orders-id {
+  font-weight: 600;
+  color: #F47521;
+}
+
+/* Customer Info */
+.orders-customer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.orders-customer-name {
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+/* Price */
+.orders-price {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+/* Editing Inputs */
+.orders-date-input,
+.orders-status-select {
+  padding: 8px 12px;
+  font-size: 13px;
+  min-width: 140px;
+}
+
+/* Reject Button */
+.orders-reject-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #ef4444;
+  background: none;
+  border: 1px solid #ef4444;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.orders-reject-btn:hover {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .seller-table th:nth-child(4),
+  .seller-table td:nth-child(4) {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .seller-tabs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .seller-table th:nth-child(2),
+  .seller-table td:nth-child(2),
+  .seller-table th:nth-child(3),
+  .seller-table td:nth-child(3) {
+    display: none;
+  }
+  
+  .seller-table-actions {
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .seller-table-actions .seller-btn {
+    width: 100%;
+  }
+}

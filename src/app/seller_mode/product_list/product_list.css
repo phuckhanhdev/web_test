@@ -1,0 +1,25 @@
+/* ============================================
+   PRODUCTS PAGE
+   ============================================ */
+.products-page {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Delete Button */
+.products-delete-btn {
+  color: #ef4444 !important;
+}
+
+.products-delete-btn:hover {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+}
+
+.products-delete-confirm-btn {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+.products-delete-confirm-btn:hover {
+  background-color: #dc2626;
+}

@@ -1,0 +1,197 @@
+/* ============================================
+   SETTINGS PAGE
+   ============================================ */
+.settings-page {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Layout */
+.settings-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+}
+
+/* Sidebar Tabs */
+.settings-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.settings-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: left;
+}
+
+.settings-tab-btn:hover {
+  border-color: #F47521;
+  color: #F47521;
+}
+
+.settings-tab-btn.active {
+  background-color: #F47521;
+  border-color: #F47521;
+  color: #fff;
+}
+
+.settings-tab-btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Content Area */
+.settings-content {
+  min-width: 0;
+}
+
+/* Profile Section */
+.settings-profile {
+  display: flex;
+  gap: 40px;
+}
+
+.settings-profile-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.settings-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  background-color: #f5f5f5;
+  border: 3px solid #F47521;
+}
+
+.settings-upload-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #F47521;
+  background-color: rgba(244, 117, 33, 0.1);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.settings-upload-btn:hover {
+  background-color: #F47521;
+  color: #fff;
+}
+
+.settings-upload-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.settings-profile-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Discount Value */
+.settings-discount-value {
+  font-size: 16px;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.settings-discount-value strong {
+  color: #F47521;
+  font-size: 18px;
+}
+
+/* Methods List */
+.settings-methods-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings-method-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background-color: #fafafa;
+  border-radius: 10px;
+}
+
+.settings-method-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.settings-method-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.settings-method-note {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Delete Button */
+.settings-delete-btn {
+  color: #ef4444 !important;
+}
+
+.settings-delete-btn:hover {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .settings-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .settings-sidebar {
+    flex-direction: row;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+  }
+  
+  .settings-tab-btn {
+    flex-shrink: 0;
+    padding: 10px 16px;
+  }
+  
+  .settings-profile {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .settings-profile-form {
+    width: 100%;
+  }
+}

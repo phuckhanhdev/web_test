@@ -1,0 +1,173 @@
+/* ============================================
+   VIEW ORDER PAGE
+   ============================================ */
+.view-order-page {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Grid Layout */
+.view-order-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* Customer Info */
+.view-order-customer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.view-order-customer-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.view-order-customer-row svg {
+  width: 20px;
+  height: 20px;
+  color: #F47521;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.view-order-customer-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Order Info */
+.view-order-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.view-order-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Labels and Values */
+.view-order-label {
+  font-size: 13px;
+  color: #666;
+}
+
+.view-order-value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+/* Product Row */
+.view-order-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.view-order-product-image {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  background-color: #f5f5f5;
+  flex-shrink: 0;
+}
+
+.view-order-product-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.view-order-price {
+  font-weight: 600;
+  color: #F47521;
+}
+
+/* Footer */
+.view-order-footer {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 24px;
+}
+
+/* Note */
+.view-order-note {
+  height: fit-content;
+}
+
+.view-order-note-text {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Summary */
+.view-order-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.view-order-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #666;
+}
+
+.view-order-summary-row span:last-child {
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.view-order-total {
+  padding-top: 12px;
+  border-top: 1px solid #e5e5e5;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.view-order-total span:last-child {
+  color: #F47521;
+  font-size: 20px;
+}
+
+/* Actions */
+.view-order-actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .view-order-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .view-order-footer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .view-order-info-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

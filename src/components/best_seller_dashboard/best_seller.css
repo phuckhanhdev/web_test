@@ -1,0 +1,68 @@
+.best_seller_tag {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 15px;
+  cursor: pointer;
+  gap: 15px;
+  transition: all 0.3s ease;
+}
+
+.best_seller_tag:hover {
+  background-color: #fff;
+  border-color: #F47521;
+  box-shadow: 0 4px 12px rgba(244, 117, 33, 0.15);
+  transform: translateX(5px);
+}
+
+.best_seller_tag_img {
+  width: 80px;
+  height: 80px;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid #e9ecef;
+  transition: border-color 0.3s ease;
+}
+
+.best_seller_tag:hover .best_seller_tag_img {
+  border-color: #36d7b7;
+}
+
+.best_seller_product_infor {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.best_seller_product_infor p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #1a1a1a;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.best_seller_product_infor p:first-child {
+  font-weight: 500;
+  color: #333;
+}
+
+.best_seller_product_infor p:last-child {
+  font-weight: 700;
+  color: #F47521;
+  font-size: 1rem;
+}

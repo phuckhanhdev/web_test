@@ -1,0 +1,190 @@
+/* ============================================
+   CATEGORY CARD - CLEAN STYLE
+   ============================================ */
+
+.category-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: #f0f0f0;
+}
+
+.category-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.3) 50%,
+    transparent 100%
+  );
+  z-index: 1;
+  transition: opacity 0.2s ease;
+}
+
+.category-card:hover::before {
+  opacity: 0.9;
+}
+
+/* Category Image */
+.category-card-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.category-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.category-card:hover .category-card-image img {
+  transform: scale(1.08);
+}
+
+/* Category Content */
+.category-card-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  z-index: 2;
+}
+
+.category-card-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+  text-transform: capitalize;
+}
+
+.category-card-count {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Hover Icon */
+.category-card-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  opacity: 0;
+  width: 44px;
+  height: 44px;
+  background-color: #F47521;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: all 0.25s ease;
+}
+
+.category-card:hover .category-card-icon {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.category-card-icon svg {
+  width: 20px;
+  height: 20px;
+  color: #fff;
+}
+
+/* ============================================
+   CATEGORY CARD VARIANTS
+   ============================================ */
+
+/* Large variant */
+.category-card.large {
+  aspect-ratio: 2/1;
+}
+
+.category-card.large .category-card-name {
+  font-size: 18px;
+}
+
+/* Horizontal variant */
+.category-card.horizontal {
+  aspect-ratio: unset;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #fff;
+  border: 1px solid #eee;
+  padding: 12px;
+  gap: 12px;
+}
+
+.category-card.horizontal::before {
+  display: none;
+}
+
+.category-card.horizontal .category-card-image {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.category-card.horizontal .category-card-content {
+  position: relative;
+  padding: 0;
+}
+
+.category-card.horizontal .category-card-name {
+  color: #1a1a1a;
+  font-size: 13px;
+}
+
+.category-card.horizontal .category-card-count {
+  color: #999;
+}
+
+.category-card.horizontal:hover {
+  border-color: #F47521;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .category-card {
+    border-radius: 8px;
+  }
+  
+  .category-card-content {
+    padding: 12px;
+  }
+  
+  .category-card-name {
+    font-size: 12px;
+  }
+  
+  .category-card.large .category-card-name {
+    font-size: 16px;
+  }
+  
+  .category-card-icon {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .category-card-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+}

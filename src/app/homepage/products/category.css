@@ -1,0 +1,2 @@
+/* Import shared listing styles */
+@import "../category/[category_id]/category.css";
